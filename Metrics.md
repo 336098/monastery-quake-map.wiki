@@ -1,7 +1,7 @@
 # Minimum path width - no paths narrower than this
 16 blocks should be the size that would look right visually, although the player can walk on 1-unit length paths
 
-# Half cover height - player can shoot over this)
+# Half cover height - player can shoot over this
 40 seems to be the limit for shooting over. 32 is a more accurate number to work with though since it is exactly half the player height
 
 # Full cover height - fully blocks player
