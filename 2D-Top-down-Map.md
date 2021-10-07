@@ -1,4 +1,3 @@
-# todo
+# The map's initial design focuses on three main wings to the monastery. The foyer's large stairwell and ornate rug serves as an entryway, the library features corridors of bookshelves with a balcony overlooking the study, and the worship chamber boasts a lofty stage overlooking a crowd of pews with gothic pillars and stained glass in accompaniment. 
 
-## 2nd level heading
-test
+![](https://github.com/336098/monastery-quake-map/blob/main/images/MonasteryTopdown.png?raw=true)
