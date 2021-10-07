@@ -17,5 +17,7 @@
 144 is a "good" median height for this. 208 seems to be possible for rocket jumping, although that needs to be very precise. So maybe 200 would better serve a max height.
 
 # Easy jump length - easy jumpable gaps will be this long.
+128 units is a pretty simple gap without elevation and autorunning
 
 # Hard jump length - harder jumpable gaps will be this long.
+232 might end up being the max length a player can reach. So maybe use this number sparingly and go slightly lower for "general" hard gaps; something like 208-224.
