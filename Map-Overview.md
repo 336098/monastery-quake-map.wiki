@@ -1,8 +1,8 @@
 # Overview
-todo
+An ominous presence awaits all who enter the old abandoned monastery. Once a place of great import to the wealthy denizens of the town, this old mansion has taken up new residents with a much more sinister plot. Seized now for a place of demonic worship, come find what lies within this fast-paced multiplayer Quake map...
 
 # Theme
-todo
+The map was inspired by classic horror motifs such as the "Spooky" chapter of Conker's Bad Fur Day and aspects of the "Karazhan" mage tower from World of Warcraft: The Burning Crusade
 
 # WADs
 
